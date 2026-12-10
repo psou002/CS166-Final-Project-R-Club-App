@@ -1,0 +1,17 @@
+expense_ID,amount,description,expense_date,submitted_by,club_ID,event_ID
+1,35.00,pizza,2026-10-06,20,14,1
+2,50.00,pizza and drinks,2026-10-07,20,14,2
+3,35.00,pizza,2026-10-08,20,14,3
+4,35.00,pizza,2026-10-09,20,14,4
+5,75.00,,2026-10-10,39,10,5
+6,50.00,,2026-10-11,39,10,6
+7,150.00,supplies for fundraiser,2026-10-12,39,10,7
+8,40.00,,2026-10-13,65,2,8
+9,35.00,,2026-10-14,65,2,9
+10,50.00,some snacks and dress shirts,2026-10-15,65,2,10
+11,35.00,,2026-10-16,26,3,11
+12,70.00,bought samples for event,2026-10-17,26,3,12
+13,1450.00,booked and planned event,2026-10-18,26,3,13
+14,35.00,snacks and drinks for event,2026-10-19,4,5,14
+15,35.00,food for event,2026-10-20,4,5,15
+16,150.00,bought three boxes of succulents,2026-10-21,23,1,16

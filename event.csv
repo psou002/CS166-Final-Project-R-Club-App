@@ -1,0 +1,17 @@
+event_ID,name,start_time,end_time,venue_ID,club_ID
+1,Social Meeting,10/7/2026 18:00,10/7/2026 20:00,3,14
+2,General Meeting,10/8/2026 18:00,10/8/2026 20:00,4,14
+3,Beginner Chess Night,10/9/2026 18:00,10/9/2026 20:00,5,14
+4,Tournament Practice,10/10/2026 18:00,10/10/2026 20:00,2,14
+5,Recruitment Info Session,10/11/2026 18:00,10/11/2026 20:00,7,10
+6,Quarterly Social,10/12/2026 18:00,10/12/2026 20:00,6,10
+7,Baking Fundraiser,10/13/2026 18:00,10/13/2026 20:00,7,10
+8,Resume Workshop,10/14/2026 18:00,10/14/2026 20:00,1,2
+9,Networking Night,10/15/2026 18:00,10/15/2026 20:00,1,2
+10,Interview Practice,12/16/2026 18:00,12/16/2026 20:00,1,2
+11,Social Night,10/17/2026 18:00,10/17/2026 20:00,8,3
+12,Skincare Review,10/18/2026 18:00,10/18/2026 20:00,8,3
+13,Wellness Retreat,12/9/2026 18:00,12/9/2026 20:00,2,3
+14,Finals Destress,12/7/2026 18:00,12/7/2026 20:00,7,5
+15,History Night,10/21/2026 18:00,10/21/2026 20:00,2,5
+16,Adopt a Succulent,10/22/2026 18:00,10/22/2026 20:00,7,1
