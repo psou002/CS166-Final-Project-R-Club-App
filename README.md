@@ -1,8 +1,9 @@
 # CS166-Final-Project-R-Club-App
-Files required for submitting the Final Project of CS166.
+Team: Dillon Hoang and Priscilla Sou
+> Files required for submitting the Final Project of CS166.
 
 # Steps to Configure and Run App (on CS166 Server):
-## Requirements: Installation of Java or JDK
+> Requirements: Installation of Java or JDK on local device
 1. `ssh <netid>@cs166.cs.ucr.edu`
 2. Start the local database with: `cs166_db_start`
 3. Assuming a folder holds all provided .sql, .csv files: `cd cs166_project`
